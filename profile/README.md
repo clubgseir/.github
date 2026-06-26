@@ -44,7 +44,7 @@ Cette organisation GitHub est le hub central pour **tout le code source produit 
 Projets initiés et développés par nos membres — des prototypes expérimentaux aux systèmes entièrement documentés, réalisés dans le cadre des activités, compétitions et programmes de formation du club.
 
 ### 🤝 Projets Maison des Sciences de l'Oriental (MSO)
-Le Club GSEIR est partenaire technique de la **Maison des Sciences de l'Oriental**, un centre de vulgarisation scientifique et d'innovation au service de la région Orientale du Maroc. Les dépôts préfixés par `mso-` regroupent les projets réalisés par nos membres pour et en collaboration avec la MSO, incluant des installations interactives, des dispositifs pédagogiques et des systèmes intelligents.
+Le Club GSEIR est partenaire technique de la **Maison des Sciences de l'Oriental**, un centre de vulgarisation scientifique et d'innovation au service de la région Orientale du Maroc. Certains projets de cette organisation ont été réalisés pour et en collaboration avec la MSO — installations interactives, dispositifs pédagogiques et systèmes intelligents — et sont identifiés comme tels dans leur description et `README.md`.
 
 ---
 
@@ -61,9 +61,7 @@ nom-du-projet/
 └── README.md         # Présentation du projet, instructions et contributeurs
 ```
 
-Convention de nommage des dépôts :
-- `mso-<nom-du-projet>` — Projets en collaboration avec la MSO
-- `<nom-du-projet>` — Projets internes du club
+Chaque dépôt précise dans sa description et son `README.md` s'il s'agit d'un projet interne du club ou d'une réalisation en collaboration avec la MSO.
 
 ---
 
